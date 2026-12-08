@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+:root{--bg:#f5f7fc;--ink:#171923;--blue:#3478f6;--muted:#8c94a3;--line:#e7ebf2}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:34px 18px 38px;background:var(--bg);color:var(--ink);font-family:Inter,Arial,sans-serif}
+.page{width:min(100%,790px);margin:0 auto}
+.hero{text-align:center;margin:0 0 35px}
+.hero h1{margin:0;color:#3478f6;font-size:clamp(1.75rem,5vw,2.8rem);font-weight:950;letter-spacing:-.045em;line-height:1.08}
+.hero p{margin:5px 0 0;font-size:clamp(.95rem,2.4vw,1.25rem);font-weight:900;color:#151923}
+.comparison{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.column h2{text-align:center;font-size:clamp(.76rem,1.8vw,1rem);font-weight:900;letter-spacing:-.025em;margin:0 0 12px;white-space:nowrap}
+.otp-card{min-height:235px;background:#fff;border:1px solid #edf0f5;border-radius:13px;padding:17px 15px 13px;display:flex;flex-direction:column;align-items:center;text-align:center;box-shadow:0 9px 23px rgba(28,44,75,.07);transition:box-shadow .25s,transform .25s}
+.otp-card:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(28,44,75,.10)}
+.premium-card{border:1px solid #dfe7ff;box-shadow:0 12px 27px rgba(52,120,246,.09)}
+.brand-icon{width:27px;height:27px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:900;margin-bottom:9px}
+.basic-brand{background:#e9f1ff;color:#3478f6}
+.premium-brand{background:#3478f6;color:white;box-shadow:0 4px 10px #3478f644}
+.otp-card h3{font-size:.77rem;font-weight:800;margin:0 0 5px}
+.instruction{font-size:.52rem;color:#8b93a1;margin:0 0 16px}
+.otp-inputs{display:flex;justify-content:center;gap:5px;width:100%;margin-bottom:15px}
+.otp-inputs input{width:clamp(22px,4vw,31px);height:34px;border:1px solid #dfe4ed;border-radius:7px;background:#fff;color:#172033;text-align:center;font:700 .9rem Inter,sans-serif;outline:none;caret-color:#3478f6;transition:border-color .2s,box-shadow .2s,background .2s}
+.otp-inputs input:focus{border-color:#3478f6;box-shadow:0 0 0 3px rgba(52,120,246,.12)}
+.otp-inputs input.filled{border-color:#9cb9fa;background:#f7faff}
+.otp-inputs input.invalid{border-color:#e35c67;background:#fff7f7}
+.premium-inputs input{border-color:#d9e2f6;background:#fbfcff}
+.premium-inputs input:focus{border-color:#3478f6;box-shadow:0 0 0 3px rgba(52,120,246,.13)}
+.verify-button{width:100%;height:32px;border:0;border-radius:7px;background:#e9f0ff;color:#3478f6;font:700 .65rem Inter,sans-serif;cursor:pointer;transition:filter .2s,transform .2s,background .2s}
+.verify-button:hover{filter:brightness(.97);transform:translateY(-1px)}
+.basic-verify{margin-top:auto}
+.premium-verify{background:linear-gradient(105deg,#3478f6,#6584f8);color:#fff;box-shadow:0 5px 12px rgba(52,120,246,.2);margin-top:10px}
+.resend-row{font-size:.48rem;color:#939baa;margin:-5px 0 0}
+.resend-button{border:0;background:transparent;padding:0 0 0 3px;color:#3478f6;font:700 .49rem Inter,sans-serif;cursor:pointer}
+.feedback{min-height:12px;font-size:.52rem;font-weight:600;color:#17a36b;margin:6px 0 0}
+.feedback.error{color:#d44e5d}
+.otp-card.success .brand-icon{background:#20aa70;color:white}
+.otp-card.success .brand-icon::after{content:"";position:absolute}
+.otp-card.success .verify-button{background:#e7f8ef;color:#15945d;box-shadow:none}
+footer{text-align:center;color:#3478f6;font-size:clamp(1.05rem,3vw,1.5rem);font-weight:950;letter-spacing:-.035em;margin:39px auto 0}
+@media(max-width:560px){body{padding:28px 12px 32px}.hero{margin-bottom:30px}.comparison{grid-template-columns:1fr;gap:21px}.column{width:min(100%,360px);margin:auto}.column h2{font-size:.9rem}.otp-card{min-height:220px;padding:17px 19px}.otp-inputs{gap:8px}.otp-inputs input{width:36px;height:39px}.instruction{font-size:.62rem}.otp-card h3{font-size:.9rem}.verify-button{height:36px;font-size:.72rem}.resend-row{font-size:.57rem}.resend-button{font-size:.58rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
